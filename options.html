@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Auto Close Blocked Sites – Options</title>
+    <style>
+      body { font: 14px/1.4 system-ui, sans-serif; padding: 16px; max-width: 700px; }
+      textarea { width: 100%; min-height: 220px; }
+      .hint { color: #666; margin-top: 4px; }
+      button { padding: 8px 12px; }
+    </style>
+  </head>
+  <body>
+    <h1>Blocked domains</h1>
+    <p>One domain per line. Examples: <code>youtube.com</code>, <code>twitter.com</code>, <code>reddit.com</code></p>
+    <textarea id="list"></textarea>
+    <div class="hint">Subdomains are covered automatically (e.g., <code>www.youtube.com</code>, <code>m.youtube.com</code>).</div>
+    <p><button id="save">Save</button> <span id="status" class="hint"></span></p>
+    <script src="options.js"></script>
+  </body>
+</html>

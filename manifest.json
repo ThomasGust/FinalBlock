@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Auto Close Blocked Sites",
+  "version": "1.0.0",
+  "description": "Closes the tab when visiting blocked domains.",
+  "permissions": ["tabs", "storage", "webNavigation"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_page": "options.html",
+  "action": {
+    "default_title": "Auto Close Blocked Sites"
+  }
+}
